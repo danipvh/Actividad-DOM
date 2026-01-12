@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Actividad DOM</title>
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+  <h1>Actividad DOM</h1>
+
+
+  <!-- REPETIR PALABRA -->
+  <section>
+    <h2>1. Repetir palabra</h2>
+
+    <label>Palabra:</label>
+    <input type="text" id="palabra">
+
+    <label>¿Cuántas veces:?</label>
+    <input type="number" id="veces">
+
+    <button onclick="repetirPalabra()">Repetir</button>
+
+    <div id="resultadoRepetir" class="resultado"></div>
+  </section>
+
+
+
+
+  <!-- CAMBIAR EL COLOR DE FONDO DEL TEXTO -->
+  <section>
+    <h2>2. Aplicar color</h2>
+
+    <select id="color">
+      <option value="black">Negro</option>
+      <option value="red">Rojo</option>
+      <option value="blue">Azul</option>
+      <option value="green">Verde</option>
+    </select>
+
+    <button onclick="aplicarColor()">Aplicar</button>
+
+    <p id="textoColor">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus provident omnis velit tempore iste earum aliquid natus excepturi consequuntur cupiditate expedita sint ab aut, distinctio assumenda et nemo, sapiente quibusdam?
+    </p>
+  </section>
+
+
+
+
+  <!-- CÁLCULO -->
+  <section>
+    <h2>3. Calcular</h2>
+
+    <input type="number" id="num1" placeholder="Ingrese un número">
+    <input type="number" id="num2" placeholder="Ingrese otro número">
+
+    <button onclick="calcular()">Calcular</button>
+
+    <div id="resultadoCalculo" class="resultado"></div>
+  </section>
+
+
+
+
+  <!-- INVERTIR PALABRA -->
+  <section>
+    <h2>4. Invertir texto</h2>
+
+    <input type="text" id="textoInvertir" placeholder="Ingrese algo">
+
+    <button onclick="invertirTexto()">Invertir</button>
+
+    <div id="resultadoInvertir" class="resultado"></div>
+  </section>
+
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
